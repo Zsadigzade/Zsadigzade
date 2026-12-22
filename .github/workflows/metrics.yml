@@ -5,7 +5,7 @@
 # the profile. This workflow generates the SVGs inside our own Actions run and
 # commits them to the `output` branch (never main: only default-branch commits count
 # toward the contribution graph, and a daily bot commit there looks scripted).
-# The branch is created by the snake workflow; run that one first.
+# The `output` branch does not exist yet: create it before setting the token.
 #
 # Requires secret METRICS_TOKEN: a classic personal access token with the
 # `read:user` scope ONLY. It reads public data, so the language chart covers
