@@ -12,7 +12,7 @@ I build mobile apps and AI tools that help people search photos and explore fitn
 
 - **Compass**: As Co-Founder & CTO at Caucasus AI Labs (Jun–Oct 2026), I built an AI assistant that answers questions using a company’s own documents and cites its sources.
 - **BRUH Social**: I co-founded BRUH and built its iOS and Android app, including in-app subscriptions. Users ask questions anonymously and get meme replies. [App Store](https://apps.apple.com/cz/app/bruh-social/id6761007303) · [Google Play](https://play.google.com/store/apps/details?id=com.bruh.app)
-- **[TrainBud](https://github.com/Zsadigzade/trainbud)**: An open-source MCP server that lets you ask Claude or ChatGPT about your Garmin Connect workouts, sleep and recovery. It also has a watch widget on the Garmin store.
+- **[TrainBud](https://github.com/Zsadigzade/trainbud)**: An open-source MCP server that lets you ask Claude or ChatGPT about your Garmin Connect workouts, sleep and recovery. Its watch widget shows how today compares with your usual. [npm](https://www.npmjs.com/package/trainbud) · [Garmin store](https://apps.garmin.com/apps/303bda81-2851-44b3-8550-a6fa5923f427)
 
 ## Research and experiments
 
