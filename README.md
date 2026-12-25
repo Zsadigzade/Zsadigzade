@@ -17,6 +17,7 @@ I build mobile apps and AI tools that help people search photos and explore fitn
 ## Research and experiments
 
 - **[Multi-Stage Image Retrieval](https://github.com/Zsadigzade/multi-stage-image-search)**: Search 5,000 photos by text, image or URL on a laptop CPU. A saliency map highlights the parts of each photo that explain the match. [Try the demo](https://zsadigzade.github.io/image-search-demo/)
+- **[kartoteka](https://github.com/Zsadigzade/kartoteka)**: Turns a sports club's messy spreadsheets and PDF forms into one clean member register. It shows the source cell of every value and asks when it is not sure. Tested only on made-up clubs so far.
 - **[Table Tennis Referee](https://github.com/Zsadigzade/tt-referee)**: Finds the rallies in a table tennis video, decides who won each one and keeps the score. It is a research prototype.
 - **[Stock Picker](https://github.com/Zsadigzade/stock-picker-prereg)**: I tested seven stock-picking ideas on the S&P 500, with the rules written down first. All seven failed, and the repo shows how.
 - **[The Haggle](https://github.com/Zsadigzade/The-Haggle)**: Two AI agents, a buyer and a seller, haggle over the price of a job with simulated money. Built by a team of three at a Prague hackathon in October 2026.
